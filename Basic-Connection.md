@@ -19,6 +19,6 @@ Nach der Registrierung bzw. Aktualisierung des Bots, werden die Plugins geladen.
 Sollte ein Fehler auftreten kann dieser über einen Debug Request im Webpanel gespeichert werden. Dort werden sie dann zusammengefasst und aufgelistet.
 
 Die Parameter für den Request:
-- **err:** Der Error. Zeilenumbrüche werden automatisch in <br /> umgewandelt. HTML-Tags sind nicht erlaubt.
+- **err:** Der Error. Zeilenumbrüche werden automatisch in &lt;br /&gt; umgewandelt. HTML-Tags sind nicht erlaubt.
 - **os:** Das Betriebssystem des Bots. Wird im Webpanel angezeigt.
 - **pwd:** Das Passwort in $bot_name.
