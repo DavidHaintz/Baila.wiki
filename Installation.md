@@ -15,3 +15,5 @@ Erklärung der Werte:
 ### Installation
 
 Nach einem Aufruf der index.php wird alles wie oben beschrieben installiert. Nach einem Reload ist das Panel verwendbar. Die Logindaten werden in den Installationstexten ausgegeben (root:toor) und sind danach auf der Seite "Users" änderbar.
+
+Um die GeoIP-Datenbank nun zu importieren, muss nur noch ip2c/import.php aufgerufen werden. Sollte es zu lange brauchen, dann muss die Execution-Time in der php.ini temporär erhöht werden.
