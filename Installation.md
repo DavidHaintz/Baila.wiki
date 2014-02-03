@@ -10,3 +10,8 @@ Erklärung der Werte:
 - **$db_user:** Der User mit dem auf die Datenbank zugegriffen werden kann.
 - **$db_pass:** Das zugehörige Passwort zum User.
 - **$bot_pass:** Das Passwort mit dem sich die Bots anmelden. Betrifft nur den Entwickler.
+
+
+### Installation
+
+Nach einem Aufruf der index.php wird alles wie oben beschrieben installiert. Nach einem Reload ist das Panel verwendbar. Die Logindaten werden in den Installationstexten ausgegeben (root:toor) und sind danach auf der Seite "Users" änderbar.
