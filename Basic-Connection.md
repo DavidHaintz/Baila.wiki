@@ -1,4 +1,4 @@
-Um Spamer einen Strich durch die Rechnung zu machen, müssen die Bots bei jeder Verbindung ein Passwort mitsenden. Dieses ist in der includes/config.php unter der Variable $bot_name setzbar. Jegliche Requests werden von der gate.php verarbeitet.
+Um Spammern einen Strich durch die Rechnung zu machen, müssen die Bots bei jeder Verbindung ein Passwort mitsenden. Dieses ist in der includes/config.php unter der Variable $bot_name setzbar. Jegliche Requests werden von der gate.php verarbeitet.
 Der Request und dessen Parameter werden über einen normalen GET-Request übergeben, wobei es hierbei zwei Arten von Requests gibt.
 
 
