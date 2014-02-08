@@ -9,7 +9,8 @@ Um sich ein Command zu holen, wird ein Task Request gesendet. Dieser registriert
 Die Parameter für den Request:
 - **hwid:** Die Hardware-ID oder GUID des Bots. Muss einzigartig sein, da dadurch der Bot identifiziert wird.
 - **os:** Das Betriebssystem des Bots. Wird im Webpanel angezeigt.
-- **pwd:** Das Passwort in $bot_name.
+- **pwd:** Das Passwort in $bot_pass.
+- **uid:** Die User-ID des besitzenden Users (optional).
 
 Nach der Registrierung bzw. Aktualisierung des Bots, werden die Plugins geladen. Um nun eine fehlerfreie Ausführung zu gewährleisten, sollte man sich eigene Parameter hinzufügen und nach getaner Arbeit die Ausführung über die('') beenden.
 
