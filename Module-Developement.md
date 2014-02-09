@@ -34,7 +34,7 @@ Die page.php stellt das Interface für das Modul dar und wird im Webpanel aufger
 $TEMPLATE['site'] = 'Testmodul';
 $TEMPLATE['text'] = 'Testtext';
 $TEMPLATE['js'] = '<script>/*Javascript*/</script>';
-?>```
+?>´´´
 
 
 ## gate.php
