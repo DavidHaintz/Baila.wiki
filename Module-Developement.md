@@ -30,11 +30,13 @@ Die Module werden im Ordner modules gespeichert. Der Name des Ordners kann Leerz
 
 Die page.php stellt das Interface für das Modul dar und wird im Webpanel aufgerufen. Es muss das $TEMPLATE-Array ausgefüllt werden. Das Minimum ist folgendes.
 
-```<?php
+```php
+<?php
 $TEMPLATE['site'] = 'Testmodul';
 $TEMPLATE['text'] = 'Testtext';
 $TEMPLATE['js'] = '<script>/*Javascript*/</script>';
-?>´´´
+?>
+´´´
 
 
 ## gate.php
