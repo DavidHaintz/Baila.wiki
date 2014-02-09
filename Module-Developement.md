@@ -40,3 +40,22 @@ $TEMPLATE['js'] = '<script>/*Javascript*/</script>';
 
 
 ## gate.php
+
+Die gate.php wird nach der Anmeldung des Bots und vor der Taskausgabe aufgerufen. Sollte bei Aufrufung des Moduls eine Taskausgabe also unerwünscht sein, dann muss der Entwickler die Ausführung mit _die('')_ beenden.
+
+Um die ungewünschte Ausführung zu vermeiden, wird empfohlen einen eindeutigen Get-Parameter zu wählen. Für unser Testmodul wäre ein passender Parameter _$_GET['testmodul_moduldata']_.
+
+Es wird empfohlen am Anfang des Skripts über _include_once('../../includes/all.inc')_ die verfügbaren Funktionen zu laden, um eventuelle Unterschiede in den PHP-Interpretern auszugleichen.
+
+Beispiel:
+```php
+<?php
+include_once('../../includes/all.inc');
+
+if (isset($_GET['testmodul_moduldata']))
+{
+	// Process data
+	die('');
+}
+?>
+```
