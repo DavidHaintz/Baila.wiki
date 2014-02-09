@@ -36,7 +36,7 @@ $TEMPLATE['site'] = 'Testmodul';
 $TEMPLATE['text'] = 'Testtext';
 $TEMPLATE['js'] = '<script>/*Javascript*/</script>';
 ?>
-´´´
+```
 
 
 ## gate.php
