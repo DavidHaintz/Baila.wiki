@@ -1,5 +1,5 @@
 Um Spammern einen Strich durch die Rechnung zu machen, müssen die Bots bei jeder Verbindung ein Passwort mitsenden. Dieses ist in der includes/config.php unter der Variable $bot_pass setzbar. Jegliche Requests werden von der gate.php verarbeitet.
-Der Request und dessen Parameter werden über einen normalen GET-Request übergeben, wobei es hierbei zwei Arten von Requests gibt.
+Der Request und dessen Parameter werden über einen normalen GET-Request übergeben, wobei es hierbei vier Arten von Requests gibt.
 
 
 ### Task Request
@@ -13,6 +13,16 @@ Die Parameter für den Request:
 - **uid:** Die User-ID des besitzenden Users (optional).
 
 Nach der Registrierung bzw. Aktualisierung des Bots, werden die Plugins geladen. Um nun eine fehlerfreie Ausführung zu gewährleisten, sollte man sich eigene Parameter hinzufügen und nach getaner Arbeit die Ausführung über die('') beenden.
+
+
+### Success/Failed Request
+
+Um dem Webpanel die erfolgreiche Ausführung bzw. Beendigung eines Tasks mitzuteilen, reicht wiederum ein simpler Get-Request. Selbiges gilt für fehlgeschlagene Tasks.
+
+Die Parameter für den Request:
+- **success/failor:** Bei Erfolg success, andernfalls failor. Die ID des Tasks.
+- **hwid:** Die Hardware-ID oder GUID des Bots. Muss einzigartig sein, da dadurch der Bot identifiziert wird.
+- **pwd:** Das Passwort in $bot_pass.
 
 
 ### Debug Request
