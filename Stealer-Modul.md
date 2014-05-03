@@ -2,7 +2,7 @@ Das erste Beispielmodul ist ein Modul für einen Stealer um den Funktionsumfang 
 
 ### Request
 
-Die Parameter für den Request müssen dem Task Request (https://github.com/IRET0x00/Baila/wiki/Basic-Connection/) angehängt werden.
+Die Parameter für den Request müssen dem [Task Request](https://github.com/IRET0x00/Baila/wiki/Basic-Connection/) angehängt werden.
 
 Die Parameter für den Request:
 - **stealer_app:** Die Applikation in der die Daten gespeichert sind.
