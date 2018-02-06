@@ -11,4 +11,4 @@ Willkommen beim Wiki des Baila-Projekts.
 
 
 ### Module
-- [Stealer Modul](https://github.com/IRET0x00/Baila/wiki/Stealer-Modul)
+- [PWSafe Modul](https://github.com/IRET0x00/Baila/wiki/Stealer-Modul)
