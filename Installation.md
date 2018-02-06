@@ -1,7 +1,8 @@
 Die Installation wurde in der index.php implementiert. Da ich als Entwickler nicht Lust habe bei jeder Änderung der Datenbank ein neues db.sql-File einzuspielen, wird bei jedem Aufruf der index.php mit den GET-Parametern "install" die Existenz der Tabellen und auch Einträgen geprüft. Sollte eines davon mal fehlen, wird dies automatisch installiert und es erscheint ein einfaches Text-Output. Ein Reload zeigt dann das normale Panel an. Setzt man ihn auf "force" werden nur die vom Webpanel verwendeten Tabellen in der Datenbank gelöscht.
 
-Save install: http://host.tld/index.php?install=do
-Force install: http://host.tld/index.php?install=force
+Quick Reference:
+- Save install: http://host.tld/index.php?install=do
+- Force install: http://host.tld/index.php?install=force
 
 ### Konfiguration
 
