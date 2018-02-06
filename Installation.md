@@ -3,7 +3,6 @@ Die Installation wurde in der index.php implementiert. Da ich als Entwickler nic
 Save install: http://host.tld/index.php?install=do
 Force install: http://host.tld/index.php?install=force
 
-
 ### Konfiguration
 
 Um loszulegen werden die Daten der Datenbank gebraucht. Hierzu öffnet man die includes/config.php und editiert die Werte der Konfiguration.
